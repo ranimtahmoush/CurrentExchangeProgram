@@ -1,0 +1,74 @@
+{
+  "info": {
+    "name": "Currency Exchange API",
+    "_postman_id": "a1b2c3d4-transaction-samples",
+    "description": "Example requests for the transactions endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Exchange - Happy Path",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fromUser\": \"user1\",\n  \"toUser\": \"user2\",\n  \"fromCurrency\": \"USD\",\n  \"toCurrency\": \"EUR\",\n  \"amountFrom\": 100\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/transactions/exchange",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","transactions","exchange"]
+        }
+      }
+    },
+    {
+      "name": "Exchange - Invalid (null amount)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fromUser\": \"user1\",\n  \"toUser\": \"user2\",\n  \"fromCurrency\": \"USD\",\n  \"toCurrency\": \"EUR\",\n  \"amountFrom\": null\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/transactions/exchange",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","transactions","exchange"]
+        }
+      }
+    },
+    {
+      "name": "Get History (user)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/transactions/history/{{userId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","transactions","history","{{userId}}"]
+        }
+      }
+    },
+    {
+      "name": "Export Transactions (CSV)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/transactions/export/{{userId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","transactions","export","{{userId}}"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "userId", "value": "user1" }
+  ]
+}

@@ -1,0 +1,4 @@
+{"action":"transaction","amountTo":null,"fromCurrency":"USD","level":"info","message":"Transaction Created: undefined exchanged undefined USD for NaN EUR","timestamp":"2026-02-22T12:41:34.669Z","toCurrency":"EUR"}
+{"action":"transaction","amountTo":null,"fromCurrency":"USD","level":"info","message":"Transaction Created: undefined exchanged undefined USD for NaN LBP","timestamp":"2026-02-22T12:42:10.337Z","toCurrency":"LBP"}
+{"action":"transaction","amountTo":null,"fromCurrency":"USD","level":"info","message":"Transaction Created: undefined exchanged undefined USD for NaN LBP","timestamp":"2026-02-22T12:42:20.468Z","toCurrency":"LBP"}
+{"action":"transaction","amountFrom":100,"amountTo":85,"fromCurrency":"USD","fromUser":"user1","level":"info","message":"Transaction Created: user1 exchanged 100 USD for 85 EUR","timestamp":"2026-02-22T12:58:44.201Z","toCurrency":"EUR","toUser":"user2"}
